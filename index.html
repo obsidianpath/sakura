@@ -170,7 +170,7 @@
     .envelope-wrapper.is-opening .envelope-body {
       transform: translateY(72px) scale(0.95);
       opacity: 0;
-      transition-delay: 0.65s;
+      transition-delay: 4.3s;
     }
 
     /* Inner lining visible when flap opens */
@@ -398,7 +398,7 @@
       position: absolute;
       inset: 0;
       pointer-events: none;
-      z-index: 8;
+      z-index: 4;
       overflow: hidden;
       border-radius: 14px;
     }
@@ -1527,7 +1527,7 @@
           gustTarget = 0.9;
           isOpen = true;
           isTransitioning = false;
-        }, 920);
+        }, 5400);
       }
 
       function replayOpening() {
